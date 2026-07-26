@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Samuel Aigbefo 
 
-<!--
-**samuel-aigbefo/samuel-aigbefo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Engineer passionate about building fast, accessible, and scalable web applications.
 
-Here are some ideas to get you started:
+I primarily work with React, Next.js, TypeScript, and Tailwind CSS to create responsive, user focused interfaces. I also have experience building backend services with Node.js, Express.js, and MongoDB, allowing me to contribute across the full stack when needed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about writing clean, maintainable code, solving real world problems, and continuously improving my skills through hands-on projects and collaboration.
+
+## Tech Stack
+
+React • Next.js • TypeScript • JavaScript • Tailwind CSS • Node.js • Express.js • MongoDB • TanStack Query • JWT • REST APIs • Git • GitHub • Vercel
+
+## Currently
+
+- Building production ready web applications
+- Exploring AWS and cloud technologies
+- Contributing to open source projects
+- Open to Frontend and Full Stack opportunities
+
+## Connect
+
+Portfolio: https://samuelaigbefo.vercel.app
+
+LinkedIn: https://linkedin.com/in/aigbefosamuel
+
+Email: samuelehigale@gmail.com
